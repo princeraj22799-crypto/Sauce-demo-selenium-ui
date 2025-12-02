@@ -1,0 +1,15 @@
+{
+  "env": "qa",
+
+  "qa": {
+    "base_url": "https://www.saucedemo.com/"
+  },
+
+  "dev": {
+    "base_url": "https://dev.example.com/login"
+  },
+
+  "prod": {
+    "base_url": "https://prod.example.com/login"
+  }
+}

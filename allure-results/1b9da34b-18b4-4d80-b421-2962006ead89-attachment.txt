@@ -1,0 +1,23 @@
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+✅ OK: https://saucelabs.com/
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+❌ Broken: https://www.saucedemo.com/inventory.html# (Status 404)
+⚠️ Error checking https://twitter.com/saucelabs: HTTPSConnectionPool(host='twitter.com', port=443): Read timed out. (read timeout=5)
+⚠️ Error checking https://www.facebook.com/saucelabs: HTTPSConnectionPool(host='www.facebook.com', port=443): Read timed out. (read timeout=5)
+❌ Broken: https://www.linkedin.com/company/sauce-labs/ (Status 999)
+
+==== SUMMARY ====
+Working links: 1
+Broken links: 18

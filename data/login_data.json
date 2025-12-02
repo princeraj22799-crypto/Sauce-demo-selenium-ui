@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "type": "valid",
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    {
+      "type": "invalid",
+      "username": "locked_out_user",
+      "password": "secret_sauce"
+    },
+    {
+      "type": "valid",
+      "username": "problem_user",
+      "password": "secret_sauce"
+    }
+  ]
+}
